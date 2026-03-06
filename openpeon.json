@@ -1,0 +1,169 @@
+{
+  "cesp_version": "1.0",
+  "name": "wc3_brewmaster_de",
+  "display_name": "Pandaren Brewmaster (DE)",
+  "version": "1.0.0",
+  "description": "German voice lines for the Pandaren Brewmaster hero from Warcraft III: The Frozen Throne",
+  "author": {
+    "name": "PaulBFB",
+    "github": "PaulBFB"
+  },
+  "license": "CC-BY-NC-4.0",
+  "language": "de",
+  "tags": ["warcraft", "wc3", "german", "pandaren", "brewmaster"],
+  "categories": {
+    "session.start": {
+      "sounds": [
+        {
+          "file": "sounds/PandarenBrewmasterReady1.wav",
+          "label": "Bereit zum Brauen!",
+          "sha256": "40e5815eace3761989e918556b0bc6cb3e37cb2cb9fa4474ad2dba09195e7461"
+        },
+        {
+          "file": "sounds/PandarenBrewmasterWhat1.wav",
+          "label": "Was darf's sein?",
+          "sha256": "25e80c5b0ce7fba578dc0394b187cf9533a358433a966b8fbe21ee953077c6d9"
+        },
+        {
+          "file": "sounds/PandarenBrewmasterWhat3.wav",
+          "label": "Noch eine Runde?",
+          "sha256": "fd8bbbec011e340892f3fa0310677659417dbf41b620072421b5d897f97c78d0"
+        }
+      ]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/PandarenBrewmasterYes1.wav",
+          "label": "Ah, das wird gut!",
+          "sha256": "6134fa821242b768faabebfb6a7fc1ded748236bee0af9862e4f9a44505d5c11"
+        },
+        {
+          "file": "sounds/PandarenBrewmasterYes2.wav",
+          "label": "Lad mich erst mal auf einen Drink ein!",
+          "sha256": "81248fa6064a20c58eb6d46fb3bba7b7e92d0c76d1403d406b6bba934ae49491"
+        },
+        {
+          "file": "sounds/PandarenBrewmasterYes3.wav",
+          "label": "Los geht's!",
+          "sha256": "9babe3f256cdf89cb6902478597eb618b832f960918b29258f54e70038f05c4b"
+        },
+        {
+          "file": "sounds/PandarenBrewmasterYes4.wav",
+          "label": "Klingt nach einem Plan!",
+          "sha256": "87cdeec5eb6edc5defc456d8ae6a7a13bf0d14b14f3241de79849695eeae7bbd"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/PandarenBrewmasterYesAttack1.wav",
+          "label": "Trink einen!",
+          "sha256": "9f6f255dcb90b034b8c7de51aa22076ece7f6e8c7cb79ff046e1d5614617ba69"
+        },
+        {
+          "file": "sounds/PandarenBrewmasterYesAttack2.wav",
+          "label": "Geht aufs Haus!",
+          "sha256": "531da46328cc67fd523efb00ff3c5c0366633d31454c93f0c6533fd539e1b9c7"
+        },
+        {
+          "file": "sounds/PandarenBrewmasterYesAttack3.wav",
+          "label": "Letzte Runde!",
+          "sha256": "39d0124f0d21b45e385bb18e09a252bfb81d8ed3bebd7e3fc230af5f9437a49c"
+        },
+        {
+          "file": "sounds/PandarenBrewmasterYesAttack4.wav",
+          "label": "Zeit zu kaempfen!",
+          "sha256": "e8a8aa1501afb81c5d4f599c349fce7cfef281b31593fc5494e8e16259515b17"
+        },
+        {
+          "file": "sounds/PandarenBrewmasterWarcry1.wav",
+          "label": "Fuer Pandaria!",
+          "sha256": "2d4a0d9e658ed2ea264cd294447790b7f82ad7a1d25cf84aadad0658685f2970"
+        },
+        {
+          "file": "sounds/PandarenBrewmasterAttackEffort1.wav",
+          "label": "Kampfschrei!",
+          "sha256": "a660e3c7d8979f83e20dacc6c130e8443420956a3555349d8e69f0b8d1688e2d"
+        },
+        {
+          "file": "sounds/PandarenBrewmasterAttackEffort2.wav",
+          "label": "Nimm das!",
+          "sha256": "bd69f3d530a252ae1a25f6213349d7c559ed7872c72fdfaed4ed2dc8e05e0951"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/PandarenBrewmasterPissed1.wav",
+          "label": "Ich kann mein Haus von hier sehen!",
+          "sha256": "5884f7cdef50dab7a967ca20e1e7e23be4347409b128ec3301935d1ecfd2482d"
+        },
+        {
+          "file": "sounds/PandarenBrewmasterPissed2.wav",
+          "label": "Torkeln... torkeln...",
+          "sha256": "9c54de88996f743e248dcc8b4e541c6c305b5e08d7c5d5c5bfd1159ee4637930"
+        },
+        {
+          "file": "sounds/BrewMasterDeath1.wav",
+          "label": "Ugh.",
+          "sha256": "9282496c33fc7086e45476cdc8f9ef2782ad1baee968e946af63238d970e1048"
+        }
+      ]
+    },
+    "input.required": {
+      "sounds": [
+        {
+          "file": "sounds/PandarenBrewmasterWhat2.wav",
+          "label": "Was braut sich zusammen?",
+          "sha256": "728b17771296a29e277f904ef01914cf7e5d8155eef11b931c567d8e74fbbb06"
+        },
+        {
+          "file": "sounds/PandarenBrewmasterWhat4.wav",
+          "label": "Wie kann ich dienen?",
+          "sha256": "dd5816a07e341254a266460f67208539716c4bef2f0468bb7f50fa1316bc6c4d"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/PandarenBrewmasterPissed3.wav",
+          "label": "Ich wuerde lieber trinken...",
+          "sha256": "6ce6782d2827f8dddd6c8ae2b05b20aee07ad5fd03d7ba9720b4675d35139f11"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/PandarenBrewmasterPissed4.wav",
+          "label": "Als ich das letzte Mal so betrunken war...",
+          "sha256": "5c321902aff770caeb9a5290ff61254e91894515924de8ce065b8bc7c89ee7fd"
+        },
+        {
+          "file": "sounds/PandarenBrewmasterPissed5.wav",
+          "label": "Mein Vater... er war ein Braumeister...",
+          "sha256": "bc1eeb90ecfcf04af6fff91b076f445972d5dcff932709a13a71be18af3b851e"
+        },
+        {
+          "file": "sounds/PandarenBrewmasterPissed6.wav",
+          "label": "Frisches, kuehles Bier hier!",
+          "sha256": "a764ba6f3e4db38fec2f27f7bd1f1d0ca59f45077b646fb37dfd44a30683ea13"
+        },
+        {
+          "file": "sounds/PandarenBrewmasterPissed7.wav",
+          "label": "Du siehst etwas... durstig aus.",
+          "sha256": "77d79a72e14318998fee956e09b18df0a500c69527640d6c0468f7414f3e11e0"
+        },
+        {
+          "file": "sounds/PandarenBrewmasterPissed8.wav",
+          "label": "Schuettel nicht das Fass!",
+          "sha256": "062849d1ced687979604304f88e6328ead8f31d5ee0d7ba5a53f1716b2d54f20"
+        }
+      ]
+    }
+  }
+}
